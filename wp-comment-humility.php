@@ -5,7 +5,7 @@
  * Plugin URI:  https://wordpress.org/plugins/wp-comment-humility/
  * Description: Move the "Comments" menu underneath "Posts"
  * Author:      John James Jacoby
- * Version:     0.1.1
+ * Version:     0.1.2
  * Author URI:  https://profiles.wordpress.org/johnjamesjacoby/
  * License:     GPL v2 or later
  * Text Domain: wp-comment-humility

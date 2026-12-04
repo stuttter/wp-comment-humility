@@ -3,7 +3,7 @@ Contributors: johnjamesjacoby, stuttter
 Tags: comment, core, menu
 Requires at least: 4.3
 Tested up to: 7.2
-Stable tag: 0.1.0
+Stable tag: 0.1.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -42,6 +42,12 @@ The WordPress support forums: https://wordpress.org/support/plugin/wp-comment-hu
 http://github.com/stuttter/wp-comment-humility/
 
 == Changelog ==
+
+= 0.1.2 =
+* Declare compatibility with WordPress 7.2.
+
+= 0.1.1 =
+* Add translation support and correct a syntax error.
 
 = 0.1.0 =
 * Initial release
